@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "recipe-clipper": {
+      "type": "http",
+      "url": "https://www.recipe-clipper.com/api/mcp"
+    }
+  }
+}

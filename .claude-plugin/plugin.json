@@ -1,0 +1,22 @@
+{
+  "name": "recipe-clipper",
+  "displayName": "Recipe-Clipper",
+  "description": "Save recipes from any link into your own Recipe-Clipper collection, find them again, sort them into folders and build a shopping list, right from Claude.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Tin Box (Mike Foley)",
+    "url": "https://www.recipe-clipper.com"
+  },
+  "homepage": "https://www.recipe-clipper.com",
+  "repository": "https://github.com/mikefdad/recipe-clipper-plugin",
+  "license": "MIT",
+  "keywords": [
+    "recipes",
+    "cooking",
+    "meal planning",
+    "shopping list",
+    "recipe saver",
+    "clip recipes"
+  ],
+  "privacyPolicyUrl": "https://www.recipe-clipper.com/privacy"
+}
