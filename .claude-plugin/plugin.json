@@ -2,7 +2,7 @@
   "name": "recipe-clipper",
   "displayName": "Recipe-Clipper",
   "description": "Save recipes from any link into your own Recipe-Clipper collection, find them again, sort them into folders and build a shopping list, right from Claude.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "Tin Box (Mike Foley)",
     "url": "https://www.recipe-clipper.com"
